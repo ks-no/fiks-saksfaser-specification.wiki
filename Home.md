@@ -8,5 +8,5 @@ Denne wiki'en er under arbeid.
 
 ### Hvordan finner man ut hvilken som er gjeldende fase?
 1. Man ser først på FaseStatus. Det kan være flere som har status "Under arbeid".
-2. Man ser under objektet Milepel på `frist` datofeltet, og `journaldato` datofeltet.
+2. Man ser under objektet Milepel på datofeltene som `frist`, `utfoert` og `journaldato` datofeltet.
  
